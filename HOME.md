@@ -8,5 +8,5 @@ In this project, we are planning to develop a stance detection tool that can aut
 
 Since this fake news dataset is new, there are not enough papers to address this dataset. However, the stance detection and text classification task are thoroughly studied.
 
-There is one paper 
+There is one paper quite similar to
 
