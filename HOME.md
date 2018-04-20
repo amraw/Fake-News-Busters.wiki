@@ -14,3 +14,5 @@ The Fake news challenge team provided a baseline model where they extracted feat
 
 ## 3. Methods Used
 
+LSTM have been really great in natural language processing task. That's why we choose it for our project.
+
