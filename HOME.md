@@ -4,7 +4,7 @@ machine learning / deep learning techniques for the problem of stance detection.
 
 In this project, we are planning to develop a stance detection tool that can automatically reason about the relationship between a new headline and body text. In other words, the task is to identify whether a headline-article body pair agrees, disagree, discuss, or unrelated. This tool can be used as a building block to develop an automated veracity checker which can quickly check the veracity of a new claim based on the agreement with the claims made by other news organization with the known level of reliability and bias.
 
-## 2 Related Work
+## 2. Related Work
 
 Since this fake news dataset is new, there are not enough papers to address this dataset. However, the stance detection and text classification task are thoroughly studied.
 
