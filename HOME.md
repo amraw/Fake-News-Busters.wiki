@@ -8,5 +8,9 @@ In this project, we are planning to develop a stance detection tool that can aut
 
 Since this fake news dataset is new, there are not enough papers to address this dataset. However, the stance detection and text classification task are thoroughly studied.
 
-There is one paper which is closely related to our problem where they are doing stance detection on Twitter tweets. In this task, given the tweet and the target i.e a politician, the goal is to estimate whether the tweet is in favor, against, or neutral toward the given target. The previous task is quite similar to our job given the article body we have to predict whether it is agreeing, disagreeing, discussing or unrelated to a given headline. 
+There is one paper[1] which is closely related to our problem where they are doing stance detection on Twitter tweets. In this task, given the tweet and the target, i.e., a politician, the goal is to estimate whether the tweet is in favor, against, or neutral toward the given target. The previous task is quite similar to our job given the article body we have to predict whether it is agreeing, disagreeing, discussing or unrelated to a given headline. In twitter stance detection they are using bi-directional LSTM to read tweet condition on the target. We are also planning something quite similar, but instead of bi-directional LSTM, we are using LSTM only that conditions the analysis of the headline on the article representation.
+
+The Fake news challenge team provided a baseline model where they extracted features from the headline and body and passed it to a gradient boosting classifier. On the train set, they achieved an accuracy of 77%, and on the test set, they achieved an accuracy of 75%.  In our model, we combined the features extracted from the headline and body and combined it with LSTM output and achieve an accuracy $$$$$.
+
+
 
