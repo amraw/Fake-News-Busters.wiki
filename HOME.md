@@ -16,4 +16,4 @@ The Fake news challenge team provided a baseline model where they extracted feat
 
 LSTM have been really great in natural language processing task. That's why we choose it for our project.
 
-Let (x_1^H)
+Let (x<sup>superscript</sup>)
