@@ -12,5 +12,5 @@ There is one paper[1] which is closely related to our problem where they are doi
 
 The Fake news challenge team provided a baseline model where they extracted features from the headline and body and passed it to a gradient boosting classifier. On the train set, they achieved an accuracy of 77%, and on the test set, they achieved an accuracy of 75%.  In our model, we combined the features extracted from the headline and body and combined it with LSTM output and achieve an accuracy $$$$$.
 
-
+## 3. Methods Used
 
