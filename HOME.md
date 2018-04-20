@@ -8,5 +8,5 @@ In this project, we are planning to develop a stance detection tool that can aut
 
 Since this fake news dataset is new, there are not enough papers to address this dataset. However, the stance detection and text classification task are thoroughly studied.
 
-There is one paper quite similar to
+There is one paper which is closely related to our problem where they are doing stance detection on Twitter tweets. In this task, given the tweet and the target i.e a politician, the goal is to estimate whether the tweet is in favor, against, or neutral toward the given target. The previous task is quite similar to our job given the article body we have to predict whether it is agreeing, disagreeing, discussing or unrelated to a given headline. 
 
