@@ -17,4 +17,4 @@ The Fake news challenge team provided a baseline model where they extracted feat
 
 LSTM have been great in natural language processing task. That's why we choose it for our project.
 
-Let ($H_{2}O$)
+Let (h<sub>1</sub>,h<sub>2</sub>, h<sub>3</sub>, ...., h<sub>n</sub>) 
